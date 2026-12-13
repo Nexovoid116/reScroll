@@ -7,4 +7,6 @@ reScroll is an local/offline first, open-source personal content platform that p
 
 a personal social feed where you publish things for yourself
 
+no account requirement, no internet requirement, no subscription required. you need them only if you want to connect to online servers
+
 reScroll isn't primarily a note-taking app, reminder app, or photo/media gallery. It's a combination of these things, presented through a familiar social-media experience.
